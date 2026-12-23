@@ -36,8 +36,8 @@ Danh sách này gom mọi thứ website và bộ thương hiệu đang chờ t�
 
 ## 4. Kỹ thuật
 
-- [ ] **`ANTHROPIC_API_KEY`** trong Vercel → Settings → Environment Variables. Thiếu biến này, Harmony AI chỉ trả lời theo mẫu soạn sẵn.
-- [ ] **Duyệt đặc tả đặt dịch vụ** `docs/dat-lich.md` và trả lời năm câu ở mục 2 (nơi lưu dữ liệu, 24 hồ sơ mẫu, lời hứa ký quỹ, hộp thư nhận yêu cầu, hạng AI). Hiện form đăng ký nhà cung cấp, yêu cầu ở trang nhà cung cấp và đăng ký nhận bài đều **báo thành công nhưng chưa lưu dữ liệu**.
+- [ ] **`ANTHROPIC_API_KEY`** trong Vercel → Settings → Environment Variables. **Chưa gắn vội:** chờ xong đợt 0 của `docs/dat-lich.md`, nếu không Harmony sẽ giới thiệu 24 nhà cung cấp mẫu như thật. Trong lúc thiếu khóa, Harmony chỉ trả lời theo mẫu soạn sẵn.
+- [ ] **Duyệt đặc tả đặt dịch vụ** `docs/dat-lich.md` và trả lời sáu câu ở mục 2 (nơi lưu dữ liệu, 24 hồ sơ mẫu, lời hứa ký quỹ, hộp thư nhận yêu cầu, hạng AI, phí 3–5%). Hiện form đăng ký nhà cung cấp, yêu cầu ở trang nhà cung cấp và đăng ký nhận bài đều **báo thành công nhưng chưa lưu dữ liệu**.
 - [ ] **Người am hiểu luật** soát phần đồng ý và chuyển dữ liệu cá nhân ra nước ngoài trước khi mở nhận yêu cầu thật (mục 7 của đặc tả).
 - [ ] Kiểm tra tên miền `timeless-harmony.com` đã trỏ về Vercel (sitemap và ảnh chia sẻ đang dùng tên miền này).
 - [ ] Công cụ đo lường truy cập (Vercel Analytics, Plausible hoặc Google Analytics).

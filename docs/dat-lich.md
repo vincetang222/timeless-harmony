@@ -10,25 +10,28 @@ Bản đầu **không có**: thanh toán, ký quỹ, tài khoản đăng nhập,
 
 Cách làm học từ ba mẫu trong [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps): Insurance Claim (trò chuyện → sổ ghi → hồ sơ cho người duyệt), TripCraft (nhu cầu → kế hoạch và ngân sách), MCP Apps (chọn và đặt ngay trong khung chat). Chỉ học cách làm, không dùng code của họ.
 
-## 2. Năm điều cần bạn quyết
+## 2. Sáu điều cần bạn quyết
 
 | # | Câu hỏi | Mình đề xuất |
 |---|---|---|
 | 1 | **Lưu dữ liệu ở đâu?** Gói Supabase miễn phí cho tối đa 2 project chạy cùng lúc; `keo-web` và `alive` đã dùng hết. | Mở cho khách thật thì tạo tổ chức riêng gói Pro, **25 USD/tháng**: không bị tạm dừng, có sao lưu. Trong lúc xây, nếu tạm dừng được một project cũ thì dùng miễn phí. |
-| 2 | **24 hồ sơ mẫu?** | Giữ để người xem hình dung, gắn nhãn "Hồ sơ minh họa", bỏ đánh giá, số đám cưới, điểm sao, nhãn "Đã xác minh" và nút gửi yêu cầu. Harmony không giới thiệu 24 hồ sơ này. |
-| 3 | **Lời hứa ký quỹ, hoàn 100%** đang có trên 6 trang, gồm cả Điều khoản? | Gỡ khỏi các trang. Thay bằng: "Timeless Harmony chưa nhận tiền. Bạn và nhà cung cấp ký hợp đồng và thanh toán trực tiếp." Ký quỹ quay lại khi làm được thật. Kéo theo: trang đang ghi thu 3–5% khi hợp đồng hoàn tất, mà chưa giữ tiền thì chưa có cách thu tự động. Đề xuất **chưa thu phí ở giai đoạn đầu**. |
+| 2 | **24 hồ sơ mẫu?** | Giữ để người xem hình dung, gắn nhãn "Hồ sơ minh họa", bỏ đánh giá, số đám cưới, điểm sao, ngày trống, nhãn "Đã xác minh". Nút "Liên hệ" đổi thành **"Nhờ tìm nơi tương tự"**, yêu cầu gửi về bạn. Harmony không giới thiệu 24 hồ sơ này. |
+| 3 | **Lời hứa ký quỹ, hoàn 100%** đang có trên 6 trang, gồm cả Điều khoản? | Gỡ khỏi các trang. Thay bằng: "Timeless Harmony chưa nhận tiền. Bạn và nhà cung cấp ký hợp đồng và thanh toán trực tiếp." Ký quỹ quay lại khi làm được thật. Gỡ luôn câu "ký hợp đồng trên nền tảng" vì chưa có tính năng này. |
 | 4 | **Yêu cầu báo về hộp thư nào, và hứa trả lời trong bao lâu?** | Một hộp thư mang tên thương hiệu mà bạn mở mỗi ngày, không dùng email cá nhân vì địa chỉ sẽ hiện trên trang. Hứa "trong 2 ngày làm việc", khớp với trang Điều khoản, thay cho "24 giờ". |
 | 5 | **Dùng AI hạng nào?** (chi phí ở mục 9) | Xây trên Haiku như code hiện tại. Trước khi mở, chạy cùng 20 cuộc thử trên Haiku và Sonnet để bạn đọc và chọn. |
+| 6 | **Phí 3–5% khi hợp đồng hoàn tất** đang ghi trên trang? Chưa giữ tiền thì chưa có cách thu tự động. | Chưa thu phí ở giai đoạn đầu và ghi rõ như vậy. Quyết lại khi có nhà cung cấp thật. |
 
 ## 3. Cặp đôi đi qua những bước nào
 
-1. **Bắt đầu** từ ô "Hỏi Harmony" ở trang chủ, trang Kế hoạch, hoặc nút "Nhờ Harmony liên hệ" ở hồ sơ nhà cung cấp.
+1. **Bắt đầu** từ ô "Hỏi Harmony" ở trang chủ, trang Kế hoạch, hoặc nút ở hồ sơ nhà cung cấp ("Nhờ Harmony liên hệ" với nơi có thật, "Nhờ tìm nơi tương tự" với hồ sơ minh họa).
 2. **Kể chuyện.** Harmony hỏi mỗi lần một hai câu. Sổ cưới tự điền; cặp đôi sửa tay được bất cứ lúc nào.
 3. **Xem gợi ý.** Kế hoạch theo mốc thời gian, cách chia ngân sách và thẻ nhà cung cấp có lý do phù hợp.
 4. **Đọc lại yêu cầu** Harmony soạn, sửa nếu muốn, điền tên và cách liên lạc, tick đồng ý.
 5. **Bấm gửi.** Chỉ khi đã lưu xong mới hiện "Đã nhận" kèm mã yêu cầu, ví dụ `TH-8K4P2`.
 
 Ai không muốn trò chuyện vẫn điền sổ bằng tay và gửi được.
+
+**Lúc mới mở, chưa có nhà cung cấp thật** nên Harmony không có ai để giới thiệu: mọi yêu cầu là "nhờ tìm giúp" và bạn đi tìm. Thẻ nhà cung cấp trong hình dưới chỉ xuất hiện khi đã có hồ sơ thật.
 
 ```
 Máy tính                                      Điện thoại
@@ -83,11 +86,12 @@ Phần chữ Harmony viết vẫn có thể sai, nên bộ 20 cuộc thử (mụ
 
 ## 7. Dữ liệu cá nhân
 
-- Có ô đồng ý riêng, không tick sẵn, ghi rõ: lưu gì, để làm gì, chuyển cho ai, và máy chủ lưu trữ cùng AI đặt ở nước ngoài.
-- Không lưu nội dung trò chuyện. Chỉ lưu sổ cưới và yêu cầu đã gửi.
+- **Ngay ở ô trò chuyện, trước tin đầu tiên**, có một dòng báo: nội dung được AI đặt ở nước ngoài xử lý, đừng ghi số điện thoại hay giấy tờ.
+- Ở bước gửi có ô đồng ý riêng, không tick sẵn, ghi rõ: lưu gì, để làm gì, chuyển cho ai, và máy chủ lưu trữ cùng AI đặt ở nước ngoài.
+- Timeless Harmony không lưu nội dung trò chuyện, chỉ lưu sổ cưới và yêu cầu đã gửi. Bên cung cấp AI giữ dữ liệu bao lâu thì phải kiểm tra trước khi viết vào trang.
 - Đề xuất xoá yêu cầu sau 12 tháng kể từ khi đóng, và xoá sớm hơn nếu cặp đôi yêu cầu.
 - Trang Điều khoản chưa có phần quyền riêng tư cho người dùng; cần viết thêm.
-- **Cần người am hiểu luật soát trước khi mở.** Luật Bảo vệ dữ liệu cá nhân (91/2025/QH15) và Nghị định 356/2025/NĐ-CP có hiệu lực từ 1/1/2026. Mình chưa đọc được toàn văn, nhất là phần chuyển dữ liệu ra nước ngoài.
+- **Cần người am hiểu luật soát trước khi mở.** Luật Bảo vệ dữ liệu cá nhân (91/2025/QH15) và Nghị định 356/2025/NĐ-CP có hiệu lực từ 1/1/2026. Mình chưa đọc được toàn văn, nhất là phần chuyển dữ liệu ra nước ngoài. Cần soát cả dòng báo ở ô trò chuyện và ô đồng ý ở bước gửi.
 
 ## 8. Khi có trục trặc
 
@@ -114,10 +118,11 @@ Giả định một cuộc trò chuyện 12 lượt hỏi, khoảng 20 lần g�
 
 ## 10. Các đợt làm
 
-**Đợt 0: Nói đúng sự thật** (không cần khóa AI hay Supabase)
-- Gắn nhãn 24 hồ sơ mẫu, gỡ số liệu và đánh giá không có thật.
-- Sửa lời hứa ký quỹ, hoàn 100%, "24 giờ", "tuyển chọn kỹ".
-- Ba chỗ đang báo thành công mà không lưu gì: yêu cầu ở trang nhà cung cấp, form đăng ký nhà cung cấp, đăng ký nhận bài ở Cẩm nang. Tạm chuyển sang mở email soạn sẵn gửi tới hộp thư ở câu 4.
+**Đợt 0: Nói đúng sự thật** (cần câu 2, 3, 4, 6; không cần khóa AI, Supabase hay tiền)
+- Gắn nhãn 24 hồ sơ mẫu, gỡ số liệu và đánh giá không có thật, kể cả con số nằm trong đoạn giới thiệu.
+- **Gỡ 24 hồ sơ mẫu khỏi chỉ dẫn của Harmony.** Trước khi xong việc này **đừng gắn khóa AI vào Vercel**, nếu không Harmony sẽ giới thiệu nơi không có thật.
+- Sửa lời hứa ký quỹ, hoàn 100%, ký hợp đồng trên nền tảng, "24 giờ", "tuyển chọn kỹ", phí 3–5%.
+- Ba chỗ đang báo thành công mà không lưu gì (yêu cầu ở trang nhà cung cấp, form đăng ký nhà cung cấp, đăng ký nhận bài ở Cẩm nang): tạm chuyển sang mở email soạn sẵn, kèm địa chỉ và nút chép cho máy không có ứng dụng email.
 - *Xong khi:* không còn nơi nào hiện "đã gửi" mà không gửi, và không còn số liệu bịa.
 
 **Đợt 1: Harmony thật** (cần khóa AI, Supabase, hộp thư)
@@ -151,7 +156,15 @@ Giả định một cuộc trò chuyện 12 lượt hỏi, khoảng 20 lần g�
 - **Bảng Supabase:** `yeu_cau`, `dang_ky_nha_cung_cap`, `dang_ky_nhan_bai`, `luot_dung`. Bật RLS, không mở quyền cho khách; chỉ máy chủ ghi bằng khóa bí mật đặt trong Vercel.
 - **Thư viện:** thêm `package.json` tối thiểu cho `api/` (thư viện chính thức của Anthropic và Supabase). Trang tĩnh vẫn không có bước build; thử trên bản xem trước của Vercel trước khi gộp.
 - **Giao diện:** sổ cưới là TẤM kính, thẻ bên trong dùng `--card-bg`; thêm bộ chọn vào `PANES` của `liquid.js`.
-- **Chỗ phải sửa ở đợt 0:** ký quỹ và hoàn tiền ở `index`, `cach-hoat-dong`, `dang-ky-supplier`, `dich-vu`, `dieu-khoan`, `supplier`; "24 giờ" ở `supplier.html`; nhãn AI và `MOCK_RESPONSES` ở `ke-hoach.html`; `submitForm()` ở `supplier.html`; `subscribeNewsletter()` ở `cam-nang.html`; nút gửi ở `dang-ky-supplier.html`. Sửa cả thẻ mô tả và dữ liệu FAQ cho Google ở `index.html`.
+- **Chỗ phải sửa ở đợt 0** (số dòng tính ở bản này):
+  - Ký quỹ, hoàn tiền: `index`, `cach-hoat-dong`, `dang-ky-supplier`, `dich-vu`, `dieu-khoan`, `supplier`; cả thẻ mô tả và dữ liệu FAQ cho Google ở `index.html`.
+  - Hợp đồng trên nền tảng: `cach-hoat-dong.html` 218, 295; `index.html` 1133.
+  - Buộc thanh toán qua nền tảng: `dieu-khoan.html` 347, 396; `cach-hoat-dong.html` 412.
+  - Phí 3–5%: `index.html` 54, 86, 1251; `cach-hoat-dong.html` 405; `dieu-khoan.html` mục 05.
+  - `suppliers.js`: `stats`, `reviews`, `available`, số liệu trong `about2`.
+  - `api/chat.js`: `SUPPLIER_LIST` và phần nhiệm vụ gợi ý từ danh sách.
+  - `ke-hoach.html`: nhãn "AI đang hoạt động", `MOCK_RESPONSES`.
+  - Báo thành công giả: `submitForm()` ở `supplier.html`, `subscribeNewsletter()` ở `cam-nang.html`, nút gửi ở `dang-ky-supplier.html`; "24 giờ" ở `supplier.html`.
 
 ## Nguồn
 
