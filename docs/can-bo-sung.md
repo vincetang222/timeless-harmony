@@ -37,13 +37,14 @@ Danh sách này gom mọi thứ website và bộ thương hiệu đang chờ t�
 ## 4. Kỹ thuật
 
 - [ ] **`ANTHROPIC_API_KEY`** trong Vercel → Settings → Environment Variables. Thiếu biến này, Harmony AI chỉ trả lời theo mẫu soạn sẵn.
-- [ ] **Chọn project Supabase** (có sẵn hay tạo mới) để lưu form đăng ký nhà cung cấp, form liên hệ và đăng ký nhận tin. Hiện ba form này **chưa lưu dữ liệu**.
+- [ ] **Duyệt đặc tả đặt dịch vụ** `docs/dat-lich.md` và trả lời năm câu ở mục 2 (nơi lưu dữ liệu, 24 hồ sơ mẫu, lời hứa ký quỹ, hộp thư nhận yêu cầu, hạng AI). Hiện form đăng ký nhà cung cấp, yêu cầu ở trang nhà cung cấp và đăng ký nhận bài đều **báo thành công nhưng chưa lưu dữ liệu**.
+- [ ] **Người am hiểu luật** soát phần đồng ý và chuyển dữ liệu cá nhân ra nước ngoài trước khi mở nhận yêu cầu thật (mục 7 của đặc tả).
 - [ ] Kiểm tra tên miền `timeless-harmony.com` đã trỏ về Vercel (sitemap và ảnh chia sẻ đang dùng tên miền này).
 - [ ] Công cụ đo lường truy cập (Vercel Analytics, Plausible hoặc Google Analytics).
 
 ## 5. Nội dung & dữ liệu
 
-- [ ] **24 hồ sơ nhà cung cấp hiện là dữ liệu mẫu** (kể cả đánh giá, số đám cưới, nhãn "Đã xác minh"). Quyết định: gắn nhãn "minh họa" hay gỡ trước khi quảng bá.
+- [ ] **24 hồ sơ nhà cung cấp hiện là dữ liệu mẫu** (kể cả đánh giá, số đám cưới, nhãn "Đã xác minh"). Quyết định ở câu 2, mục 2 của `docs/dat-lich.md`.
 - [ ] 4 bài Cẩm nang đang ghi "Sắp ra mắt": tiền bạc trước khi cưới · đám cưới 50 triệu · 5 buổi hẹn hò · giao tiếp trong hôn nhân.
 - [ ] Ba dịch vụ độc đáo "Sắp có" (mùi hương, trải nghiệm khách mời, bản đồ sao): giữ làm lời mời nhà cung cấp, hay bỏ.
 
