@@ -160,7 +160,7 @@ Giả định một cuộc trò chuyện 12 lượt hỏi, khoảng 20 lần g�
   - Ký quỹ, hoàn tiền: `index`, `cach-hoat-dong`, `dang-ky-supplier`, `dich-vu`, `dieu-khoan`, `supplier`; cả thẻ mô tả và dữ liệu FAQ cho Google ở `index.html`.
   - Hợp đồng trên nền tảng: `cach-hoat-dong.html` 218, 295; `index.html` 1133.
   - Buộc thanh toán qua nền tảng: `dieu-khoan.html` 347, 396; `cach-hoat-dong.html` 412.
-  - Phí 3–5%: `index.html` 54, 86, 1251; `cach-hoat-dong.html` 405; `dieu-khoan.html` mục 05.
+  - Phí 3–5%: `index.html` 54, 86, 1235, 1251; `cach-hoat-dong.html` 307, 384, 405; `dang-ky-supplier.html` 426; `dieu-khoan.html` mục 05.
   - `suppliers.js`: `stats`, `reviews`, `available`, số liệu trong `about2`.
   - `api/chat.js`: `SUPPLIER_LIST` và phần nhiệm vụ gợi ý từ danh sách.
   - `ke-hoach.html`: nhãn "AI đang hoạt động", `MOCK_RESPONSES`.
